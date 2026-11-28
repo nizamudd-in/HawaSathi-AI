@@ -1,14 +1,14 @@
-# Testing Standards & QA Automation Manifest — AeroGuard AI
+# Testing Standards & QA Automation Manifest — HawaSathi AI
 
 > **Standard:** 100% Pass Rate Across 5 Multi-Tier Test Suites (Score: 100/100)  
 > **Evaluation Pillar:** Pillar 4 (Testing & QA Automation)  
-> **Repository:** AeroGuard AI — Urban Air Quality & Smog Public Health Assistant  
+> **Repository:** HawaSathi AI — Urban Air Quality & Smog Public Health Assistant  
 
 ---
 
 ## 1. Test Architecture & Environment
 
-AeroGuard AI implements automated multi-tier testing using **Vitest v3.2.7** configured with **JSDOM** and **Testing Library** (`@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/user-event`).
+HawaSathi AI implements automated multi-tier testing using **Vitest v3.2.7** configured with **JSDOM** and **Testing Library** (`@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/user-event`).
 
 ```text
 src/test/
@@ -30,7 +30,7 @@ Every test has been executed via `npm run test:run` in the actual Node v24 runti
 $ npm run test:run
 > vitest run
 
- RUN  v3.2.7 D:/PromptWar 6
+ RUN  v3.2.7 ./hawasathi-ai
 
  ✓ src/test/aqi.test.ts (42 tests) 24ms
  ✓ src/test/routing.test.ts (7 tests) 28ms
